@@ -28,6 +28,11 @@ export const siteConfig = {
   hoursAr: "ساعات الدوام الداخلي غير منشورة على الموقع",
   addressAr: "مجمّع كادبي الصناعي — الخالدية، المفرق",
   promiseAr: "طلب مستوى حماية لا يُسعَّر علناً — الاعتماد أمني ومبيعات معاً",
+  engine: "طلبات حماية",
+  gap: "الموقع إنجليزي احترافي. لا مسار عربي سري لتأهيل الطلب قبل الكشف عن المواصفة.",
+  industry: "زجاج باليستي مدرّع",
+  hero: "العميل لا يشتري زجاجاً. يشتري مستوى حماية. الاقتراح يظهر هنا والإفصاح يبقى بشرياً",
+  websiteHost: "eliteglass-ind.com",
   developer: { nameAr: "م. صهيب الصالح", phone: "962787523192", prefill: "EliteGlass" },
 } as const;
 export function getDiscoveryFormUrl(): string { return readPublic("NEXT_PUBLIC_DISCOVERY_FORM_URL"); }
